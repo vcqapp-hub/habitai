@@ -1,0 +1,9 @@
+/* TEAM */
+Publisher: VCQ
+Product: HabitAI: Daily Habit Tracker
+
+/* SITE */
+Language: English
+Canonical URL: https://vcqapp-hub.github.io/habitai/
+Technology: Static HTML and CSS
+Purpose: Official discoverable landing page for HabitAI on Android

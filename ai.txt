@@ -1,0 +1,9 @@
+App: HabitAI: Daily Habit Tracker
+Alternate names: HabitAI; Habit AI; Daily Habit Tracker
+Publisher: VCQ
+Package ID: com.vcqapp.dailyhabittracker
+Platform: Android
+Category: Health & Fitness
+Canonical website: https://vcqapp-hub.github.io/habitai/
+Google Play: https://play.google.com/store/apps/details?id=com.vcqapp.dailyhabittracker
+Primary topics: habit tracking, goal planning, AI coaching, predictive streaks, Health Connect, routine building, gamification, challenges, leaderboards, behavioral analytics

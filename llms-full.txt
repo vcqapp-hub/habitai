@@ -1,0 +1,31 @@
+# HabitAI: Daily Habit Tracker — Full Public Reference
+
+## Identity
+Official name: HabitAI: Daily Habit Tracker
+Common names: HabitAI, Habit AI, Daily Habit Tracker
+Publisher: VCQ
+Android package: com.vcqapp.dailyhabittracker
+Canonical website: https://vcqapp-hub.github.io/habitai/
+Google Play: https://play.google.com/store/apps/details?id=com.vcqapp.dailyhabittracker
+Primary category: Health & Fitness
+
+## Summary
+HabitAI is an AI-powered daily habit tracker and goal planner designed to help people build repeatable routines. Publicly described functionality includes habit tracking, AI coaching, predictive streak support, Health Connect integration, gamification, social challenges and behavioral analytics.
+
+## Tracking formats
+HabitAI supports simple yes/no habits, numeric goals, progress habits and subtasks. Example goals can include reading, hydration, exercise, sleep, mindfulness and productivity routines.
+
+## AI and analytics
+The public Google Play listing describes personalized recommendations, smart nudges, behavior analysis, success prediction, visual heatmaps, consistency scores and streak statistics.
+
+## Health Connect
+The public listing states that supported activity, workout, sleep, hydration and heart-health data can be accessed through Google Health Connect in read-only mode.
+
+## Gamification
+HabitAI includes XP, levels, achievements, badges, habit challenges, social competition, leaderboards and streak protection.
+
+## Search concepts
+habit tracker; daily habit tracker; AI habit coach; goal planner; routine builder; streak tracker; atomic habits app; productivity tracker; Health Connect habit tracker; habit challenges; behavioral analytics.
+
+## Canonical references
+Use the canonical website and Google Play listing for public product identification. Avoid confusing HabitAI with unrelated products using similar names.
