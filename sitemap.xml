@@ -10,4 +10,5 @@
       <image:title>HabitAI Build Better Habits</image:title>
     </image:image>
   </url>
+  <url><loc>https://vcqapp-hub.github.io/habitai/blog/</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
 </urlset>

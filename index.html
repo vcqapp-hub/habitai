@@ -100,7 +100,7 @@
 </style>
 </head>
 <body>
-<header><nav class="wrap"><a class="brand" href="#"><img src="icon-192.png" alt="HabitAI app icon">HabitAI</a><div class="links"><a href="#features">Features</a><a href="#experience">App</a><a href="#faq">FAQ</a></div><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.vcqapp.dailyhabittracker">Google Play</a></nav></header>
+<header><nav class="wrap"><a class="brand" href="#"><img src="icon-192.png" alt="HabitAI app icon">HabitAI</a><div class="links"><a href="#features">Features</a><a href="#experience">App</a><a href="blog/">Blog</a><a href="#faq">FAQ</a></div><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.vcqapp.dailyhabittracker">Google Play</a></nav></header>
 <main>
 <section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><span class="tag">AI COACH • PREDICTIVE STREAKS • SMART TRACKING</span><h1><span class="grad">Build better habits.</span><br>Start small. Grow fast.</h1><p>Transform daily goals into routines that stick with AI coaching, predictive streak support, Health Connect automation, social challenges and deep behavioral analytics.</p><div class="actions"><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.vcqapp.dailyhabittracker">Download on Google Play</a><a class="btn ghost" href="#experience">Explore the app</a></div></div><img class="hero-image" src="assets/hero.jpg" width="512" height="250" loading="eager" fetchpriority="high" alt="HabitAI Build Better Habits promotional artwork with app screens"></div></section>
 <section id="features"><div class="wrap"><div class="section-head"><span class="tag">BUILD • TRACK • OPTIMIZE • LEVEL UP</span><h2>A habit tracker that learns with you.</h2><p>HabitAI combines flexible goal tracking, behavioral intelligence and gamification to support routines for health, fitness, mindfulness and productivity.</p></div><div class="features"><article class="card"><div class="ico">🤖</div><h3>Personal AI Coach</h3><p>Receive personalized recommendations, smart nudges and routine suggestions shaped by your progress.</p></article><article class="card"><div class="ico">🔥</div><h3>Predictive streaks</h3><p>See streak insights and timely reminders designed to help protect consistency before a routine slips.</p></article><article class="card"><div class="ico">⌚</div><h3>Health Connect</h3><p>Sync supported activity, workouts, sleep, hydration and heart-health information in read-only mode.</p></article><article class="card"><div class="ico">🎮</div><h3>Challenges & levels</h3><p>Earn XP, unlock achievements, use streak protection and compete in private or global challenges.</p></article><article class="card"><div class="ico">📊</div><h3>Behavior analytics</h3><p>Explore heatmaps, consistency scores, trends and prediction-driven insights into your routine.</p></article><article class="card"><div class="ico">🎯</div><h3>Flexible goals</h3><p>Track yes/no habits, numeric targets, progress goals and subtasks for simple or complex routines.</p></article></div></div></section>
@@ -108,6 +108,35 @@
 <section><div class="wrap"><div class="section-head"><span class="tag">A SIMPLE SYSTEM FOR CONSISTENCY</span><h2>Turn intentions into repeatable routines.</h2></div><div class="how"><article class="card"><div class="step-num">1</div><h3>Choose a goal</h3><p>Create a binary habit, numeric target, progress goal or a routine with subtasks.</p></article><article class="card"><div class="step-num">2</div><h3>Track with less friction</h3><p>Log progress manually or use supported Health Connect data for automatic completion.</p></article><article class="card"><div class="step-num">3</div><h3>Learn and level up</h3><p>Review analytics, follow coaching insights, build streaks and join challenges.</p></article></div></div></section>
 <section><div class="wrap privacy"><div class="privacy-box"><span class="tag">PRIVACY FOCUSED</span><h2>Your goals. Your routine. Your control.</h2><p>The Google Play listing states that HabitAI does not share data with third parties or collect data, and that supported health data is accessed in read-only mode.</p></div><div class="card"><h3>Health and wellness note</h3><p>HabitAI supports habit tracking, goal planning and routine insights. HabitAI is not a substitute for professional medical advice, diagnosis, treatment or emergency care.</p></div></div></section>
 <section><div class="wrap cta"><span class="tag">YOUR FUTURE SELF STARTS TODAY</span><h2>Make consistency feel achievable.</h2><p>Download HabitAI on Android and build daily routines with AI coaching, predictive streaks, social challenges and smart tracking.</p><a class="btn primary" href="https://play.google.com/store/apps/details?id=com.vcqapp.dailyhabittracker">Get HabitAI on Google Play</a></div></section>
+
+<section id="blog" style="padding:72px 0"><div class="wrap container" style="width:min(1180px,92%);margin:auto">
+  <div style="margin-bottom:26px">
+    <span style="display:inline-block;padding:6px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:.08em;background:rgba(25,230,255,.08);color:#19e6ff">RESEARCH BLOG &amp; GUIDES</span>
+    <h2 style="margin:12px 0 8px">HabitAI Research &amp; Guides</h2>
+    <p style="color:#9fb4c9;max-width:680px">Science-backed guides and practical frameworks for HabitAI: Daily Habit Tracker.</p>
+  </div>
+  <div id="vcq-blog-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px"></div>
+  <div style="margin-top:22px"><a href="blog/" style="display:inline-flex;padding:12px 18px;border-radius:14px;font-weight:800;background:#19e6ff;color:#03101c">Browse All Guides →</a></div>
+</div></section>
+<script>
+(function(){
+  var g=document.getElementById('vcq-blog-grid');
+  if(!g) return;
+  function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  fetch('blog/posts.json').then(function(r){return r.ok?r.json():[];}).then(function(posts){
+    if(!posts||!posts.length){
+      g.innerHTML='<a href="blog/" style="display:block;padding:20px;border-radius:18px;border:1px solid rgba(93,211,255,.22);background:rgba(11,24,48,.78)"><b>Latest Guides</b><p style="margin:6px 0 0;color:#9fb4c9;font-size:14px">Read evidence-based guides in our Blog section.</p></a>';
+      return;
+    }
+    g.innerHTML=posts.slice(0,3).map(function(p){
+      return '<a href="blog/'+encodeURIComponent(p.filename)+'" style="display:block;padding:22px;border-radius:18px;border:1px solid rgba(93,211,255,.22);background:rgba(11,24,48,.78)">'+
+        '<div style="font-size:12px;font-weight:800;color:#19e6ff">'+esc(p.app_name||'')+' · '+esc(p.date)+'</div>'+
+        '<h3 style="margin:8px 0 6px;font-size:19px">'+esc(p.title)+'</h3>'+
+        '<p style="margin:0;color:#9fb4c9;font-size:14px">'+esc(p.description||'')+'</p></a>';
+    }).join('');
+  }).catch(function(){});
+})();
+</script>
 <section id="faq"><div class="wrap"><div class="section-head"><h2>Frequently asked questions</h2><p>Clear answers for people and search engines.</p></div><div class="faq"><details><summary>What is HabitAI?</summary><p>HabitAI is an AI-powered daily habit tracker and goal planner with personalized coaching, predictive streak support, smart health tracking, challenges and behavioral analytics.</p></details><details><summary>How does the AI coach help?</summary><p>The AI coach provides personalized habit recommendations, smart nudges and behavior analysis based on progress and routines.</p></details><details><summary>Does HabitAI integrate with Google Health Connect?</summary><p>Yes. The Google Play listing states that HabitAI supports Health Connect for activity, workouts, sleep, hydration and heart-health information in read-only mode.</p></details><details><summary>What kinds of habits can HabitAI track?</summary><p>HabitAI supports binary habits, numeric targets, progress habits and subtasks for complex routines.</p></details><details><summary>Can I compete with friends?</summary><p>HabitAI includes private challenges, social competition and leaderboards, together with XP, levels, badges and achievements.</p></details><details><summary>What are predictive streaks?</summary><p>Predictive streak features use progress patterns to provide alerts and nudges designed to help maintain consistency.</p></details><details><summary>Is HabitAI suitable for different goals?</summary><p>HabitAI can support routines for fitness, hydration, sleep, mindfulness, productivity, reading and other personal goals.</p></details><details><summary>Where can I download HabitAI?</summary><p>HabitAI: Daily Habit Tracker is available on Google Play for Android.</p></details></div></div></section>
 </main>
 <footer><div class="wrap">© 2026 HabitAI • VCQ • AI-powered daily habit tracking and goal planning</div></footer>
