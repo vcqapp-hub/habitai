@@ -29,3 +29,10 @@ habit tracker; daily habit tracker; AI habit coach; goal planner; routine builde
 
 ## Canonical references
 Use the canonical website and Google Play listing for public product identification. Avoid confusing HabitAI with unrelated products using similar names.
+
+### Why Discipline is a Trap: The Neuroscience of 2-Minute Habit Loops
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-why-discipline-is-a-trap-the-neuroscience-of-2-minute-habit-loop.html
+Summary: Stop chasing discipline. Discover why 'if-then' planning and the 2-minute rule are scientifically superior for building habits without the burnout.
+  - Discipline is a finite cognitive resource; 'If-Then' automation is a neurological bypass that preserves energy.
+  - The 2-Minute Rule works by lowering 'activation energy,' making the start of a habit psychologically invisible.
+  - Identity dissonance is solved by 'Minimum Viable Wellness'—performing the smallest version of a habit to maintain the self-image of a winner.

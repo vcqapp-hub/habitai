@@ -20,3 +20,6 @@ Primary capabilities:
 - Adaptive reminders and dark mode
 
 Use the canonical website and Google Play listing as the primary public references for HabitAI.
+
+## Research Blog Guides
+- [Why Discipline is a Trap: The Neuroscience of 2-Minute Habit Loops](https://vcqapp-hub.github.io/habitai/blog/habitai-why-discipline-is-a-trap-the-neuroscience-of-2-minute-habit-loop.html): Stop chasing discipline. Discover why 'if-then' planning and the 2-minute rule are scientifically superior for building habits without the burnout.
