@@ -36,3 +36,10 @@ Summary: Stop chasing discipline. Discover why 'if-then' planning and the 2-minu
   - Discipline is a finite cognitive resource; 'If-Then' automation is a neurological bypass that preserves energy.
   - The 2-Minute Rule works by lowering 'activation energy,' making the start of a habit psychologically invisible.
   - Identity dissonance is solved by 'Minimum Viable Wellness'—performing the smallest version of a habit to maintain the self-image of a winner.
+
+### Stop Logging Habits: 2‑Minute Micro‑Habits That Run Themselves
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-stop-logging-habits-2-minute-micro-habits-that-run-themselves.html
+Summary: Discover how a 2‑minute if‑then habit can replace endless logging, with science‑backed tricks, a surprise night‑sky feature, and HabitAI’s frictionless automation—all in under five minutes a day.
+  - Two‑minute if‑then cues turn vague intentions into automatic triggers
+  - HabitAI’s Google Health Connect sync erases manual entry friction
+  - A surprise nightly sky‑check habit adds delight while reinforcing consistency

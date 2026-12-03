@@ -23,3 +23,4 @@ Use the canonical website and Google Play listing as the primary public referenc
 
 ## Research Blog Guides
 - [Why Discipline is a Trap: The Neuroscience of 2-Minute Habit Loops](https://vcqapp-hub.github.io/habitai/blog/habitai-why-discipline-is-a-trap-the-neuroscience-of-2-minute-habit-loop.html): Stop chasing discipline. Discover why 'if-then' planning and the 2-minute rule are scientifically superior for building habits without the burnout.
+- [Stop Logging Habits: 2‑Minute Micro‑Habits That Run Themselves](https://vcqapp-hub.github.io/habitai/blog/habitai-stop-logging-habits-2-minute-micro-habits-that-run-themselves.html): Discover how a 2‑minute if‑then habit can replace endless logging, with science‑backed tricks, a surprise night‑sky feature, and HabitAI’s frictionless automation—all in under five minutes a day.
