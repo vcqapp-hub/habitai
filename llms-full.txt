@@ -43,3 +43,10 @@ Summary: Discover how a 2‑minute if‑then habit can replace endless logging, 
   - Two‑minute if‑then cues turn vague intentions into automatic triggers
   - HabitAI’s Google Health Connect sync erases manual entry friction
   - A surprise nightly sky‑check habit adds delight while reinforcing consistency
+
+### Stop Overcomplicating: The 2-Minute Habit Hack for Burnout Recovery
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-stop-overcomplicating-the-2-minute-habit-hack-for-burnout-recove.html
+Summary: Ditch the toxic hustle. Learn how to use if-then implementation intentions to bypass evening decision fatigue and build effortless, sustainable micro-habits.
+  - Use 'if-then' logic to turn goals into low-energy automations that bypass decision fatigue.
+  - Micro-habits aren't about speed; they are about reducing the cognitive load required to start.
+  - Leverage automated syncing to remove the friction of manual tracking, keeping you in the flow state.
