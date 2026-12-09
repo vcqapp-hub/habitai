@@ -78,3 +78,10 @@ Summary: Stop the cycle of habit failure. Discover the 2-minute micro-habit rese
   - Stop manual logging: Use automation to bypass the 'decision fatigue' that kills long-term consistency.
   - The 2-Minute Reset: If a habit takes more than 120 seconds to start, you are overcomplicating the entry point.
   - Identity vs. System: Shift your focus from 'being a disciplined person' to 'having a reliable, automated system'.
+
+### Your 300-Item To-Do List Is Cognitive Debt: The 2-Minute Reset
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-your-300-item-to-do-list-is-cognitive-debt-the-2-minute-reset.html
+Summary: Stop drowning in task debt. Learn how to use 2-minute implementation intentions to clear mental clutter and rebuild your focus using behavioral science.
+  - Task debt is a cognitive load that triggers procrastination; prune your list to lower the barrier to entry.
+  - Implementation intentions (If-Then planning) automate decision-making, effectively offloading your willpower to your environment.
+  - The 2-minute micro-habit reset isn't about productivity—it's about protecting your brain from the exhaustion of constant prioritization.
