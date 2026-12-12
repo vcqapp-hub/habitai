@@ -92,3 +92,10 @@ Summary: Stop fighting decision fatigue. Learn how if-then planning and 2-minute
   - Decision fatigue is the enemy of consistency; automation is the only scalable solution for long-term habit formation.
   - The '2-minute rule' is not about the action's quality, but about removing the activation energy required to start.
   - If-then planning creates a neurological shortcut that bypasses the intention-behavior gap.
+
+### Stop the Doom-Scroll: Use If-Then Logic to Hack Your Morning Habits
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-stop-the-doom-scroll-use-if-then-logic-to-hack-your-morning-habi.html
+Summary: Break the cycle of morning doom-scrolling. Learn how to use if-then planning and HabitAI to automate your productivity and reclaim your focus in just 2 minutes.
+  - Willpower is a finite, unreliable resource; use 'If-Then' planning to move habits into your subconscious.
+  - The intention-behavior gap is closed by reducing friction, not by trying harder.
+  - Automating data collection via Health Connect eliminates the cognitive tax of tracking your own progress.
