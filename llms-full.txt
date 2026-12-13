@@ -99,3 +99,10 @@ Summary: Break the cycle of morning doom-scrolling. Learn how to use if-then pla
   - Willpower is a finite, unreliable resource; use 'If-Then' planning to move habits into your subconscious.
   - The intention-behavior gap is closed by reducing friction, not by trying harder.
   - Automating data collection via Health Connect eliminates the cognitive tax of tracking your own progress.
+
+### Stop Tracking Steps: The 2-Minute Reset That Rebuilds Self-Trust
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-stop-tracking-steps-the-2-minute-reset-that-rebuilds-self-trust.html
+Summary: Stop chasing lofty resolutions. Discover the 2-minute morning reset backed by behavioral science to automate your success and eliminate decision fatigue today.
+  - If-Then planning reduces cognitive load by pre-deciding your actions before you feel the urge to procrastinate.
+  - Automating data collection via Google Health Connect removes the 'chore' of tracking, allowing you to focus on the behavior itself.
+  - Small, kept promises to yourself are the only way to rebuild self-trust after cycles of burnout.
