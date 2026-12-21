@@ -141,3 +141,10 @@ Summary: Stop overcomplicating your morning routine. Discover how to use 2-minut
   - Stop manual logging: If your phone tracks it via Google Health Connect, stop spending mental energy on it.
   - Use 'If-Then' planning: Science proves that linking a specific trigger to a behavior reduces the need for willpower.
   - The 2-minute rule isn't about speed; it's about eliminating the friction that causes you to abandon your goals.
+
+### Why Your Brain Fights Change: The Science of the 2-Minute Reset
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-why-your-brain-fights-change-the-science-of-the-2-minute-reset.html
+Summary: Stop fighting executive dysfunction. Learn how implementation intentions and the 2-minute rule use behavioral science to bypass the brain's resistance.
+  - Implementation Intentions (If-Then planning) reduce the 'decision tax' on your prefrontal cortex.
+  - The 2-minute rule prevents 'metabolic cramping' by keeping the cognitive load below the resistance threshold.
+  - Automated tracking eliminates the shame-cycle of executive dysfunction by providing objective data over emotional judgment.
