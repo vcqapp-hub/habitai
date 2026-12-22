@@ -148,3 +148,10 @@ Summary: Stop fighting executive dysfunction. Learn how implementation intention
   - Implementation Intentions (If-Then planning) reduce the 'decision tax' on your prefrontal cortex.
   - The 2-minute rule prevents 'metabolic cramping' by keeping the cognitive load below the resistance threshold.
   - Automated tracking eliminates the shame-cycle of executive dysfunction by providing objective data over emotional judgment.
+
+### Why Your Brain Fights New Habits: The Science of 2-Minute Resets
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-why-your-brain-fights-new-habits-the-science-of-2-minute-resets.html
+Summary: Stop the morning chaos. Discover why your brain resists change and how to use 2-minute if-then micro-habits to bypass executive dysfunction and build momentum.
+  - Use 'If-Then' planning to bypass decision fatigue and executive dysfunction.
+  - Shrink any new habit to a 2-minute version to lower the barrier to entry.
+  - Automation via tracking tools removes the mental tax of remembering what to do.
