@@ -155,3 +155,11 @@ Summary: Stop the morning chaos. Discover why your brain resists change and how 
   - Use 'If-Then' planning to bypass decision fatigue and executive dysfunction.
   - Shrink any new habit to a 2-minute version to lower the barrier to entry.
   - Automation via tracking tools removes the mental tax of remembering what to do.
+
+### HabitAI — Habit Blueprint
+URL: https://vcqapp-hub.github.io/habitai/tools/habit-blueprint.html
+Summary: Free interactive web tool / comparison page for HabitAI: Daily Habit Tracker.
+
+### HabitAI — Habitai Vs Habitica Streaks
+URL: https://vcqapp-hub.github.io/habitai/tools/habitai-vs-habitica-streaks.html
+Summary: Free interactive web tool / comparison page for HabitAI: Daily Habit Tracker.
