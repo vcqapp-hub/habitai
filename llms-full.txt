@@ -198,3 +198,10 @@ Summary: Stop the morning phone scroll. Learn how the 2-minute rule and Google H
   - The 2-minute rule prevents the 'all-or-nothing' mental collapse on busy days.
   - Morning phone detoxing works best when replaced by a physical micro-habit, not empty time.
   - Automated syncing via Google Health Connect removes the 'manual entry friction' that kills most streaks.
+
+### The 2-Minute Rule: Why Your Habit Tracker Predicts Failure
+URL: https://vcqapp-hub.github.io/habitai/blog/habitai-the-2-minute-rule-why-your-habit-tracker-predicts-failure.html
+Summary: Master micro-stacking with the 2-minute rule. Learn how HabitAI uses Google Health Connect and behavioral science to stop the cycle of New Year resolution burnout.
+  - Reduce every new habit to a version that takes less than 120 seconds to complete.
+  - Use automated syncing like Google Health Connect to remove the friction of manual data entry.
+  - Prioritize 'streak protection' over perfection to maintain long-term neurological momentum.
